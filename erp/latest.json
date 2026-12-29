@@ -1,11 +1,11 @@
 {
-  "version": "0.2.8",
-  "notes": "- 오른쪽 클릭 메뉴 글자를 작게, 색 강조를 없앴습니다.\r\n- 거래 내역은 한 번 누르면 선택, 두 번 누르면 팝업이 열립니다.\r\n- 거래 앞 체크박스로 고른 거래만 내역서 출력·엑셀, 세금계산서 만들기가 됩니다.\r\n- 거래 내역서는 거래처 장부에서 오른쪽 클릭 → [거래 내역서]로 기간을 정해 뽑습니다.\r\n- 매출·매입 화면에서 기간을 정해서 볼 수 있습니다.\r\n- 미수금에서 오른쪽 클릭 → [못 받는 돈으로 정리(대손)]가 생겼습니다.\r\n- 견적서는 오른쪽 클릭으로 복사·삭제할 수 있습니다.\r\n- 인쇄할 때 위쪽 이름을 카피로그 ERP로 바꿨습니다.\r\n- 표 제목줄 위로 내용이 비쳐 보이던 것을 고쳤습니다.",
-  "pub_date": "2026-12-29T13:13:55.502Z",
+  "version": "0.2.9",
+  "notes": "- 거래처 장부에서 체크 → [세금계산서 발행]을 누르면 세금계산서 메뉴 [발행 대기]로 모입니다.\r\n- [발행 대기]에서 체크해서 일괄 발행(홈택스 엑셀) · 출력 · 삭제를 합니다.\r\n- 계산서 예약: 매달 같은 금액 거래처를 넣어 두면 그날 [발행 대기]에 저절로 들어옵니다.\r\n- 장부에 계산서 대기 / 계산서 발행 표시가 붙습니다.\r\n- [미발행 매출 불러오기]로 계산서 없는 매출을 거래처별로 한꺼번에 모을 수 있습니다.",
+  "pub_date": "2026-12-29T13:45:04.731Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZHlYbk4xRWhpOXZsOGlNa3NTdFVLZm9Sbm1XUmR2MFkvNk95SzVPcHMwc3NDc210MGxYdmRUdEFVQkUrcGdtb1JUNkJKUEV1eXRjNGN1dkxQa2paYVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUwMDM0CWZpbGU6Q09QWUxPRyBFUlBfMC4yLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi44CkZaWWN0bmF6ZDZOWWRJelVvUENtbEtjWnQ1bVNGMVU4SURvZC9mblJKTndSUEFJMWh6Vmc4L1ZEVlB5cVk5WllraDBENWNWcnlyRG15akR4dTZkcENBPT0K",
-      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.2.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZDR5RlZzR1pvaFVEMFJrSlhEc0hGTUpXdFp3VkNQQWZ6Vjc3QzQxQ1JwNFhNNHJKQ1JmRFlsZmZDRUozemJXamN2bjBkL0hvVkVPUE1iSVJIR3I4R3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUxOTAzCWZpbGU6Q09QWUxPRyBFUlBfMC4yLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi45ClIxMHNiSW1oaHY2alROU2R3MVBtTnZDZnhQKzlFa0x5RlQ4L3k1K29lSU1PREFqd25VTytpZm5yNnZSb1BpYWVaUTRwdWdRcm94MnA0c0Y3b1lGQUJBPT0K",
+      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.2.9_x64-setup.exe"
     }
   }
 }
