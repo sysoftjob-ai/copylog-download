@@ -1,11 +1,11 @@
 {
-  "version": "0.2.9",
-  "notes": "- 거래처 장부에서 체크 → [세금계산서 발행]을 누르면 세금계산서 메뉴 [발행 대기]로 모입니다.\r\n- [발행 대기]에서 체크해서 일괄 발행(홈택스 엑셀) · 출력 · 삭제를 합니다.\r\n- 계산서 예약: 매달 같은 금액 거래처를 넣어 두면 그날 [발행 대기]에 저절로 들어옵니다.\r\n- 장부에 계산서 대기 / 계산서 발행 표시가 붙습니다.\r\n- [미발행 매출 불러오기]로 계산서 없는 매출을 거래처별로 한꺼번에 모을 수 있습니다.",
-  "pub_date": "2026-12-29T13:45:04.731Z",
+  "version": "0.2.10",
+  "notes": "- 세금계산서 [CMS 출금] 칸: 계산서를 체크해 CMS 출금 신청 엑셀을 받고, CMS 회원 일괄등록 엑셀도 받을 수 있습니다.\r\n- 거래처 정보에 CMS(회원번호·은행·계좌·예금주·출금일) 칸이 생겼습니다.\r\n- 계산서 예약이 들어오면 그 거래처 장부에도 같은 매출이 자동으로 생깁니다.\r\n- [발행 대기]에 [대행 일괄발행]: 볼타·바로빌·팝빌·세무사 메일 중 골라 엑셀을 저장하고 바로 엽니다.",
+  "pub_date": "2026-12-29T14:02:17.236Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZDR5RlZzR1pvaFVEMFJrSlhEc0hGTUpXdFp3VkNQQWZ6Vjc3QzQxQ1JwNFhNNHJKQ1JmRFlsZmZDRUozemJXamN2bjBkL0hvVkVPUE1iSVJIR3I4R3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUxOTAzCWZpbGU6Q09QWUxPRyBFUlBfMC4yLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi45ClIxMHNiSW1oaHY2alROU2R3MVBtTnZDZnhQKzlFa0x5RlQ4L3k1K29lSU1PREFqd25VTytpZm5yNnZSb1BpYWVaUTRwdWdRcm94MnA0c0Y3b1lGQUJBPT0K",
-      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.2.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZDF6SnIvc1BHK3hiTzRaOS91MldYRk1qWUZOenV6S0lhU3dzRzIvUktpS2diVWRyUHhEMzB3Q0xMcmJ4bkVKRXRNR1NXQlpHSjdtWkFTcE1qTW0xRlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUyOTM2CWZpbGU6Q09QWUxPRyBFUlBfMC4yLjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTAKSzhMOElBZjV1Y0s0akIvSS9RSjJ4N3d0YlJQZElGckhzM0NQc3NWOUZpQndNTXlsT1l0QjlGTjFPTXFMZy9sNnFLMXJ4a2Zmb3ppd1JNUEFNYjlaQkE9PQo=",
+      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.2.10_x64-setup.exe"
     }
   }
 }
