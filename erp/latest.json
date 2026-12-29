@@ -1,11 +1,11 @@
 {
-  "version": "0.2.6",
-  "notes": "- 출고·입고를 거래명세표 모양 팝업에서 여러 품목 한 번에 씁니다.\r\n- 품목은 번호를 외울 필요 없이 이름 일부(예: A4, 토너)만 치면 목록에서 고릅니다.\r\n- 이 거래처에 자주 나간 품목을 눌러서 바로 넣을 수 있습니다.\r\n- 장부에서 한 번에 나간 품목은 한 줄로 묶여 보이고, 누르면 열어서 고칠 수 있습니다.",
-  "pub_date": "2026-12-29T12:28:48.438Z",
+  "version": "0.2.7",
+  "notes": "- 거래처 장부 화면은 거래 내역만 보입니다. [+ 거래 추가] 또는 오른쪽 클릭으로 등록합니다.\r\n- 오른쪽 클릭: 거래 추가 · 고치기 · 복사(오늘 날짜로) · 삭제\r\n- 거래 팝업 안에서 출고·입고·반입·반출·입금·출금을 골라 바로 바꿀 수 있습니다.\r\n- 입금은 [받을 돈 전부] 단추로 한 번에 넣을 수 있습니다.",
+  "pub_date": "2026-12-29T12:38:47.638Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZHdmRXFON09ocG9ZazJaSU1yZyszZDkyU1JKcjVBSlpGMVNWTDY3WDVxVFE0NTlpOU0vZXA5a2R3RDI5U3JsM2srWUE1dERGbTNWU01IZTEzay91UHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ3MzI3CWZpbGU6Q09QWUxPRyBFUlBfMC4yLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi42CnIzUEVwbXJzVmQ4M3VJSkgwb0RlWTVNdHhhaHMveXMyN2VDUHRjSWlVTVpZSE5hT0FJaW9zZkM0Um5icFp5QlI3T0pLQ1RiejMzUDNNK1ZWU0pNZ0NBPT0K",
-      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.2.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZDFVZTZ5WTJtSTZpZGlGZXJrYjFmUExEc09LMFM3UDRrVS9XYk9LWDg0d3I4VzNaK1p5MGl2ejR6aWJVRzlKOUUvRGxSSkorVUt0Ylk0SW5ScFJlSFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ3OTI3CWZpbGU6Q09QWUxPRyBFUlBfMC4yLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi43CnZkelZCOHY4dVB0Q2l0Vm1TcGI4NlcvbEhuR2hpOGV5YktsWlVjUlZudXlOZjVhV2YrVHc2STd6YVlkSDU5YWVhQVFtL1hpUk9ldFJOQ3B3b3hVTkRRPT0K",
+      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.2.7_x64-setup.exe"
     }
   }
 }
