@@ -1,11 +1,11 @@
 {
-  "version": "0.2.4",
-  "notes": "- 기사 한 명이 맡을 수 있는 거래처 수 한도(10곳)를 없앴습니다.\r\n- 거래처가 많을 때 화면이 느리던 문제를 고쳤습니다(미수금 계산을 한 번에).",
-  "pub_date": "2026-12-29T09:17:02.049Z",
+  "version": "0.2.5",
+  "notes": "- 카피로그 계정으로 로그인합니다(앱과 같은 계정).\r\n- 집과 회사 등 여러 PC에서 같은 장부를 씁니다. 한쪽에서 넣으면 다른 PC에 자동으로 들어갑니다.\r\n- 처음 로그인한 PC의 자료가 서버에 올라가고, 다음 PC는 서버 자료를 받습니다.",
+  "pub_date": "2026-12-29T12:07:30.459Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZDcveWU5VmYzUGFvU0FoYWw3aEMwMWFrbkwrNGtMSlpSVEd0MDBBbk9xVllEUFhDVU1zWDMzeTZqUXZmS3RTWnFJV3hYOXpwWEhWWUxpT01DYlJIdXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM1ODIxCWZpbGU6Q09QWUxPRyBFUlBfMC4yLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi40CmRhSm9GOU1VMnNMT3RXN0lqcGRzU0VuS1lIOXVOdXhzdEZ2R0dUQ1BYL2hadGpHVVdOelJUTzBqQWpKRmcxUGVCV3lxeDZBL1Y2Zk1NTVZNVDFWY0RnPT0K",
-      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.2.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZDRvQnhEaFZHUnRaeDlDQmIvVXE3Q3JIa3pHSlh3Rjhaanc0ZEFNVGRqaG9kWEpjQ1BROHZyVERvNzBGL3BXdzhEbEsrNjNuTG8yeHFpRkZSVllwZkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ2MDQ5CWZpbGU6Q09QWUxPRyBFUlBfMC4yLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi41Ckx5a1Z2Ry9KN3hKUEppNUVtanJIVkRxSGwvTXpwU1VrUXoycXdHT250U2lpUHlsMTVGNjNvR0IxYTVDVTNwK3doWlZWY1loRWZHaTlTVnlHaU56Z0NBPT0K",
+      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.2.5_x64-setup.exe"
     }
   }
 }
