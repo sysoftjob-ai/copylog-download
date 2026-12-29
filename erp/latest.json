@@ -1,11 +1,11 @@
 {
-  "version": "0.2.5",
-  "notes": "- 카피로그 계정으로 로그인합니다(앱과 같은 계정).\r\n- 집과 회사 등 여러 PC에서 같은 장부를 씁니다. 한쪽에서 넣으면 다른 PC에 자동으로 들어갑니다.\r\n- 처음 로그인한 PC의 자료가 서버에 올라가고, 다음 PC는 서버 자료를 받습니다.",
-  "pub_date": "2026-12-29T12:07:30.459Z",
+  "version": "0.2.6",
+  "notes": "- 출고·입고를 거래명세표 모양 팝업에서 여러 품목 한 번에 씁니다.\r\n- 품목은 번호를 외울 필요 없이 이름 일부(예: A4, 토너)만 치면 목록에서 고릅니다.\r\n- 이 거래처에 자주 나간 품목을 눌러서 바로 넣을 수 있습니다.\r\n- 장부에서 한 번에 나간 품목은 한 줄로 묶여 보이고, 누르면 열어서 고칠 수 있습니다.",
+  "pub_date": "2026-12-29T12:28:48.438Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZDRvQnhEaFZHUnRaeDlDQmIvVXE3Q3JIa3pHSlh3Rjhaanc0ZEFNVGRqaG9kWEpjQ1BROHZyVERvNzBGL3BXdzhEbEsrNjNuTG8yeHFpRkZSVllwZkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ2MDQ5CWZpbGU6Q09QWUxPRyBFUlBfMC4yLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi41Ckx5a1Z2Ry9KN3hKUEppNUVtanJIVkRxSGwvTXpwU1VrUXoycXdHT250U2lpUHlsMTVGNjNvR0IxYTVDVTNwK3doWlZWY1loRWZHaTlTVnlHaU56Z0NBPT0K",
-      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.2.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZHdmRXFON09ocG9ZazJaSU1yZyszZDkyU1JKcjVBSlpGMVNWTDY3WDVxVFE0NTlpOU0vZXA5a2R3RDI5U3JsM2srWUE1dERGbTNWU01IZTEzay91UHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ3MzI3CWZpbGU6Q09QWUxPRyBFUlBfMC4yLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi42CnIzUEVwbXJzVmQ4M3VJSkgwb0RlWTVNdHhhaHMveXMyN2VDUHRjSWlVTVpZSE5hT0FJaW9zZkM0Um5icFp5QlI3T0pLQ1RiejMzUDNNK1ZWU0pNZ0NBPT0K",
+      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.2.6_x64-setup.exe"
     }
   }
 }
