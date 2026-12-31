@@ -1,11 +1,11 @@
 {
-  "version": "0.2.11",
-  "notes": "- 매출·매입 메뉴를 열면 오늘 것만 먼저 보입니다.\r\n- 기간 버튼에 [오늘]과 [전체 기간]이 생겼고, 시작일·끝일을 직접 고르거나 ◀ ▶로 달을 넘길 수 있습니다.",
-  "pub_date": "2026-12-30T07:50:12.336Z",
+  "version": "0.3.0",
+  "notes": "- 경비 메뉴 추가: 왼쪽 계정(사무실·차량유지비·공과금·통신비 등) 목록, 계정 추가·이름 변경, 기간별 경비 내역·엑셀·출력. 얼마에요 공과금 내역은 [가져오기]로 올릴 수 있습니다.\r\n- 거래처를 매출/매입/둘 다로 구분합니다. 매입 거래처는 거래 추가 시 입고(매입)가 기본입니다.\r\n- 매입은 부가세 포함 금액으로 입력합니다(공급가액·세액 자동 계산).\r\n- 매입 거래처 잔액은 마이너스 대신 파란색 '미지급금'으로 표시합니다.\r\n- 거래명세표에서 품목명·수량·단가·금액을 바로 고칠 수 있고, 품목에 없는 이름도 직접 입력할 수 있습니다.\r\n- 거래처마다 '거래 중지' 스위치, 화면 맨 위 '정지 거래처 숨김/전체 표시/정지 거래처만' 선택.\r\n- 미수금 화면·출력도 정지 거래처 포함 여부를 고를 수 있고, '대손' 대신 '미수 보류'(나중에 해제 가능)로 바꿨습니다.\r\n- 카피로그 앱에서 명세표를 저장하면 같은 계정의 ERP로 자동으로 들어옵니다.\r\n- 같은 사업자번호의 여러 현장은 처음 한 번 지정하면 다음부터 자동으로 연결되고, 발행 대기에서 [같은 사업자 합치기]로 계산서를 한 장으로 만들 수 있습니다.\r\n- 화면 용어를 미수금·미지급금·원장·출고가·매입가 등 실무 용어로 바꿨습니다.",
+  "pub_date": "2026-12-31T00:12:40.643Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZDRjQXphWTM1T0pvUkQ3RUZjUXZCblNoUmU2Zmk4ZWJqMkFXYXdpL0tTcG95Y29vUFh5dk9jNzl0a1pMZStaQyt0Mnh0cElzaThndnNseDZ2SjZxeHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE3MDExCWZpbGU6Q09QWUxPRyBFUlBfMC4yLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTEKMzNVa2pzUFBjUjRScGZrT05EelNoT011TUhySU5oUTZmOXQxYnFRaVZJRGlHZ2s4M2xRTHJ0aWRMc2txbGwvdTNYYWJVc0I1ZzBkR2VoN0JMQy9XQ3c9PQo=",
-      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.2.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZDRYaTZ1K0o2MVErVXBoTVV5bTFKOFRDb2lHektibU9vTVdoYkk5Z1RXZ2JBU2RSdE9PWWYyZmpzSUdnUmkrN1lVVytJWGFJWnFIVUpSSHpIaWJ6ZXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc1OTU5CWZpbGU6Q09QWUxPRyBFUlBfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wCmlCTWt6S3dFUXJzcVNjZExDVWJpbmZMVk0xL3JnQ2ZZb2d4UTgyb1ZHdVFsdzRiRnpaZEFqdzhkQlNyNDhUcit1Rnd3TlpOQ2FJaDQ0TFFVejUvUUNBPT0K",
+      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.3.0_x64-setup.exe"
     }
   }
 }
