@@ -1,11 +1,11 @@
 {
-  "version": "0.3.1",
-  "notes": "- 모든 화면의 날짜에 연도를 표시합니다(예: 2026.12.31).\r\n- 홈 화면을 '오늘 할 일'로 바꿨습니다: 확인 대기 명세표, 세금계산서 발행 대기, 이번 주 예약 발행, 오늘 CMS 출금일, 장기 미수, 계약 만료 임박(금액은 표시하지 않음).\r\n- 다른 프로그램 자료 가져오기: 얼마에요 백업 또는 엑셀 파일(여러 개)을 넣으면 자동 변환해 등록하고, 끝나면 거래처별 잔액 대조표를 보여 줍니다. [이번 가져오기 취소]로 방금 넣은 자료만 지울 수 있습니다.\r\n- 카피로그 연결: [담당자별 거래처]에서 거래처를 골라 앱으로 보낼 수 있습니다(잠근 상태로 전송). 확인 대기 명세표는 더블클릭하면 거래명세표를 보면서 처리합니다.\r\n- 매출 목록에서 더블클릭하면 거래명세표를 볼 수 있습니다.\r\n- '기사'를 '담당자'로 바꾸고, 카피로그 연결 화면 용어를 실무 용어로 정리했습니다. 미등록 거래처를 기존 거래처와 연결하는 선택칸이 안 나오던 문제를 고쳤습니다.\r\n- 품목: 검색, 더블클릭 수정, 우클릭 추가·수정·삭제. 같은 품목이 두 줄로 생긴 것을 하나로 합칩니다. 재고 미관리 표시.\r\n- 모든 팝업: 오른쪽 위 [X] 닫기(Esc 가능), 진한 테두리·구분선, 뒤 화면 어둡게. 입력하던 내용이 있으면 닫기 전에 묻습니다.\r\n- 화면 맨 아래 하단 바(동기화 상태·마지막 백업·계정·버전). 메뉴 이동은 왼쪽 위로 옮겼습니다(Ctrl+K).\r\n- 목록을 눌러도 스크롤 위치가 유지되고, 거래처 검색 후 고르면 검색란이 비워집니다.",
-  "pub_date": "2026-12-31T06:30:06.822Z",
+  "version": "0.3.2",
+  "notes": "카피로그 ERP 0.3.2\r\n- 거래처 원장: 전체 기간을 최신순으로 보여 줍니다. 스크롤을 내리면 과거 내역이 이어서 나옵니다 (기간 선택 없앰, '전체 ○건' 표시)\r\n- 거래처 목록·미수금 목록 오른쪽 클릭: 거래처 추가 / 수정 / 삭제\r\n- 거래처 삭제 시 거래 건수·미수금을 보여 주고 [거래 중지로 변경]을 권합니다\r\n- 품목 재고: 재고 숫자를 누르면 재고 내역(기초 재고·입고·출고·조정·누계)\r\n- 품목 등록·수정: 기초 재고 수량, 재고 시작일 (시작일 이전 입출고는 재고 계산에서 뺌)\r\n- 단위 칸에 수량을 넣지 못하게 막음, 기존 '1개' 같은 단위는 '개'로 정리\r\n- 품목코드가 겹치면 저장 전에 알려 줌\r\n- 얼마에요 가져오기: 매입 거래처(201 계정) 포함, 상계 출금 반영, 거래처 매출/매입 구분, 출고가(최근 출고 단가), 현재고를 기초 재고로\r\n- 양식 가져오기: 거래처 [거래 구분] 칸 추가",
+  "pub_date": "2026-12-31T12:31:54.055Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZHdTU2xwUU04Q3RnbFU0bDJnV2ptSGZPejcwb0tXM2V4VXFmZFRDYWxxUi8yZktTb2R0L1FheVhDZlo4RnQ2N3JzWTFXT0puSDMxTGUvcmRsUGhETGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4NjAyCWZpbGU6Q09QWUxPRyBFUlBfMC4zLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4xCjZSLzdERndWWlVEVmdVRVpRMGt2eUhaZzFRQVBqWHZjaEdrSDY2YStKSjZMU0N5MnhOTnZIS3BPQlRlcWN0QllWVTFhcmZrSGczY3JjS1RYRTdMaUR3PT0K",
-      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.3.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWTVhWkt5ZVAvZHhyTFhSeXd2b1Jaa0J5cUsyQ29LbnJxMEpyMzVlenF5c1FnZzduQ1FpdTJ6ZUZpakpmT2tYemZDTWdiOW9PTG1semR4US93cnFVY0xCRXorRVArZXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIwMzEzCWZpbGU6Q09QWUxPRyBFUlBfMC4zLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4yCjE5VlYvblY5V1F5YXJqL0hzYWJSMEhqQTNuQkkzVE9jcEhCT3JMdGluRTZMYTlsaDU3YmdHNENhYytCTWpZU05iOHdMemlSZnViSkVHQzEraWNaSkJRPT0K",
+      "url": "https://github.com/sysoftjob-ai/copylog-download/raw/files/erp/copylog-erp_0.3.2_x64-setup.exe"
     }
   }
 }
